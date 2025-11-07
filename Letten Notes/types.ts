@@ -1,0 +1,7 @@
+export enum Step {
+    VISION,
+    CURRENT_STANDING,
+    CURRENT_STANDING_REASON,
+    ACTION_PLAN,
+    COMPLETE
+}
